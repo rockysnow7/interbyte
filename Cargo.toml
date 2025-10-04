@@ -1,0 +1,15 @@
+[package]
+name = "interbyte"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "interpreter"
+path = "src/bin/interpreter.rs"
+
+[[bin]]
+name = "assembler"
+path = "src/bin/assembler.rs"
+
+[dependencies]
+logos = "0.15.1"
